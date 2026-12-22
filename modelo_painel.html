@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de vendas | Empório Girassol (loja fictícia)</title>
+<meta name="description" content="Projeto de demonstração: da planilha bagunçada ao painel de vendas pronto.">
+<style>
+:root{color-scheme:light;--plano:#f9f9f9;--sup:#fff;--tinta:#191919;--tinta2:#666;--grade:#e7e7e7;--eixo:#c2c2c2;--borda:rgba(11,11,11,.1);--serie:#257de0;--fraca:#b6d5f8;--bom:#006c10;--ruim:#b42324}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--plano:#0b0b0b;--sup:#191919;--tinta:#efefef;--tinta2:#9c9c9c;--grade:#303030;--eixo:#474747;--borda:rgba(255,255,255,.1);--serie:#338ced;--fraca:#1757ac;--bom:#53c556;--ruim:#f08a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plano);color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:28px 20px 48px}
+h1{font-size:28px;line-height:1.2;margin:0}h2{font-size:17px;margin:0}
+.sub{color:var(--tinta2);margin:4px 0 0}
+.topo{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-bottom:20px}
+.abas{display:flex;border:1px solid var(--borda);border-radius:10px;padding:4px;background:var(--sup)}
+.abas button{font:inherit;color:var(--tinta2);background:none;border:0;border-radius:7px;padding:8px 16px;cursor:pointer}
+.abas button[aria-pressed=true]{background:var(--tinta);color:var(--sup);font-weight:600}
+.filtros{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px}
+label{color:var(--tinta2);font-size:14px;display:flex;align-items:center;gap:8px}
+select{font:inherit;font-size:15px;color:var(--tinta);background:var(--sup);border:1px solid var(--eixo);border-radius:8px;padding:8px 10px}
+:focus-visible{outline:2px solid var(--serie);outline-offset:2px}
+.cartao{background:var(--sup);border:1px solid var(--borda);border-radius:12px;padding:20px;min-width:0}
+.grade{display:grid;gap:16px;margin-bottom:16px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+.num{font-size:34px;font-weight:650;line-height:1.2}.rot,.delta{font-size:14px;color:var(--tinta2)}
+.delta b.bom{color:var(--bom)}.delta b.ruim{color:var(--ruim)}
+.frases{margin:8px 0 0;padding-left:20px}.frases li{margin:4px 0}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--tinta2);font-size:13px}svg text.v{fill:var(--tinta);font-weight:600}
+.marca{fill:var(--serie)}.marca.fraca{fill:var(--fraca)}.alvo{fill:transparent;outline:none}
+g.item:hover .marca,g.item:focus-within .marca{opacity:.8}
+.barra{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;padding:6px 0;font-size:14px;border-radius:6px}
+.barra .trilho{display:flex;align-items:center;gap:8px}
+.barra i{display:block;height:18px;background:var(--serie);border-radius:0 4px 4px 0;min-width:2px;flex:none}
+.barra:hover i{opacity:.8}.barra b{font-weight:600;white-space:nowrap}
+#dica{position:fixed;pointer-events:none;background:var(--tinta);color:var(--sup);border-radius:8px;padding:8px 12px;font-size:13px;display:none;z-index:9}
+#dica b{display:block;font-size:15px}
+details{margin-bottom:16px}summary{cursor:pointer;font-weight:600}
+.rolagem{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--grade);white-space:nowrap}
+td.d,th.d{text-align:right;font-variant-numeric:tabular-nums}
+.planilha td{border:1px solid var(--grade);height:31px;min-width:90px}
+.planilha h2{margin-bottom:0}
+footer{color:var(--tinta2);font-size:14px;margin-top:24px}
+[hidden]{display:none!important}
+@media(max-width:760px){svg text{font-size:18px}.g3,.g2{grid-template-columns:minmax(0,1fr)}.barra{grid-template-columns:120px 1fr}.num{font-size:28px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <div><h1>Vendas do Empório Girassol</h1><p class="sub">Loja fictícia de presentes e decoração, junho a novembro de 2026</p></div>
+    <div class="abas" role="group" aria-label="Comparar antes e depois">
+      <button id="bAntes" aria-pressed="false">Antes: a planilha</button><button id="bDepois" aria-pressed="true">Depois: o painel</button>
+    </div>
+  </div>
+  <section id="antes" hidden></section>
+  <section id="depois">
+    <div class="filtros">
+      <label>Período <select id="fMes"></select></label>
+      <label>Categoria <select id="fCat"></select></label>
+    </div>
+    <div class="grade g3" id="numeros"></div>
+    <div class="cartao grade"><div><h2>O que os números dizem</h2><ul class="frases" id="frases"></ul></div></div>
+    <div class="grade g2">
+      <div class="cartao"><h2>Faturamento por mês</h2><div id="gMes"></div></div>
+      <div class="cartao"><h2>Faturamento médio por dia da semana</h2><div id="gDia"></div></div>
+      <div class="cartao"><h2>Produtos que mais faturam</h2><div id="gProd"></div></div>
+      <div class="cartao"><h2>Como os clientes pagam</h2><div id="gPag"></div></div>
+    </div>
+    <details class="cartao"><summary>Ver os números em tabela</summary><div class="rolagem" id="tabela"></div></details>
+  </section>
+  <footer>Projeto de demonstração. A loja, os produtos e todas as vendas são inventados.</footer>
+</main>
+<div id="dica" role="status"></div>
+<script>
+const D = /*DADOS*/null;
+const MES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const MESL = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const DIA = ["dom","seg","ter","qua","qui","sex","sáb"];
+const DIAL = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const $ = id => document.getElementById(id);
+const real = (v, c = 0) => v.toLocaleString("pt-BR", {style:"currency", currency:"BRL", minimumFractionDigits:c, maximumFractionDigits:c});
+const soma = l => l.reduce((t, v) => t + v.valor, 0);
+const mesDe = v => +v.data.slice(5, 7) - 1;
+const diaDe = v => new Date(v.data + "T12:00").getDay();
+const pct = v => Math.round(v * 100) + "%";
+function el(tag, classe, texto){ const e = document.createElement(tag); if (classe) e.className = classe; if (texto != null) e.textContent = texto; return e; }
+function agrupar(lista, chave){ const m = new Map(); lista.forEach(v => { const k = chave(v); m.set(k, [...(m.get(k) || []), v]); }); return m; }
+
+const meses = [...new Set(D.vendas.map(mesDe))].sort((a, b) => a - b);
+const cats = [...new Set(D.vendas.map(v => v.categoria))].sort();
+const opcao = (s, v, t) => { const o = el("option", "", t); o.value = v; s.append(o); };
+opcao($("fMes"), "", "Todos os meses"); meses.forEach(m => opcao($("fMes"), m, MESL[m][0].toUpperCase() + MESL[m].slice(1)));
+opcao($("fCat"), "", "Todas"); cats.forEach(c => opcao($("fCat"), c, c));
+
+const dica = $("dica");
+function comDica(alvo, valor, rotulo){
+  const mostra = (x, y) => { dica.replaceChildren(el("b", "", valor), document.createTextNode(rotulo)); dica.style.display = "block";
+    dica.style.left = Math.max(8, Math.min(x + 14, innerWidth - dica.offsetWidth - 8)) + "px"; dica.style.top = Math.max(8, y - dica.offsetHeight - 10) + "px"; };
+  const some = () => dica.style.display = "none";
+  alvo.tabIndex = 0; alvo.setAttribute("aria-label", rotulo + ": " + valor);
+  alvo.addEventListener("pointermove", e => mostra(e.clientX, e.clientY)); alvo.addEventListener("pointerleave", some);
+  alvo.addEventListener("focus", () => { const r = alvo.getBoundingClientRect(); mostra(r.left + r.width / 2, r.top); }); alvo.addEventListener("blur", some);
+}
+function svg(tag, attrs, texto){ const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (texto != null) e.textContent = texto; return e; }
+function colunas(onde, itens){
+  const W = 480, H = 230, base = 200, topo = 28, passo = W / itens.length, max = Math.max(...itens.map(i => i.v), 1);
+  const s = svg("svg", {viewBox:`0 0 ${W} ${H}`, role:"group"});
+  s.append(svg("line", {x1:0, x2:W, y1:base, y2:base, stroke:"var(--eixo)"}));
+  itens.forEach((it, i) => {
+    const h = (base - topo) * it.v / max, x = passo * i + passo / 2 - 12, y = base - h, r = Math.min(4, h), g = svg("g", {class:"item"});
+    g.append(svg("path", {class:"marca" + (it.fraca ? " fraca" : ""), d:`M${x} ${base}V${y + r}q0 ${-r} ${r} ${-r}h${24 - 2 * r}q${r} 0 ${r} ${r}V${base}z`}));
+    g.append(svg("text", {class:"v", x:x + 12, y:y - 8, "text-anchor":"middle"}, it.curto));
+    g.append(svg("text", {x:x + 12, y:base + 20, "text-anchor":"middle"}, it.nome));
+    const alvo = svg("rect", {class:"alvo", x:passo * i, y:0, width:passo, height:H}); comDica(alvo, it.valor, it.longo); g.append(alvo); s.append(g);
+  });
+  $(onde).replaceChildren(s);
+}
+function barras(onde, itens){
+  const max = Math.max(...itens.map(i => i.v), 1);
+  $(onde).replaceChildren(...itens.map(it => { const l = el("div", "barra"), t = el("div", "trilho"), b = el("i"); b.style.width = `calc((100% - 90px) * ${it.v / max})`;
+    t.append(b, el("b", "", it.valor)); l.append(el("span", "", it.nome), t); comDica(l, it.valor, it.longo); return l; }));
+}
+const milhar = v => v >= 1000 ? (v / 1000).toLocaleString("pt-BR", {maximumFractionDigits:1}) + " mil" : Math.round(v).toString();
+
+function desenhar(){
+  const mes = $("fMes").value === "" ? null : +$("fMes").value, cat = $("fCat").value;
+  const daCat = D.vendas.filter(v => !cat || v.categoria === cat), lista = daCat.filter(v => mes === null || mesDe(v) === mes);
+  const atual = mes ?? meses.at(-1), anterior = meses.includes(atual - 1) ? atual - 1 : null;
+  const doMes = m => daCat.filter(v => mesDe(v) === m), ticket = l => l.length ? soma(l) / l.length : 0;
+  const tile = (rot, valor, f) => { const c = el("div", "cartao"); c.append(el("div", "rot", rot), el("div", "num", valor)); const d = el("div", "delta");
+    if (anterior !== null && f(doMes(anterior))) { const x = f(doMes(atual)) / f(doMes(anterior)) - 1; d.append(el("b", x >= 0 ? "bom" : "ruim", (x >= 0 ? "▲ " : "▼ ") + pct(Math.abs(x))), ` em ${MESL[atual]}, comparado a ${MESL[anterior]}`); }
+    else d.textContent = "Primeiro mês da planilha"; c.append(d); return c; };
+  $("numeros").replaceChildren(tile("Faturamento", real(soma(lista)), soma), tile("Vendas", lista.length.toLocaleString("pt-BR"), l => l.length), tile("Valor médio por venda", real(ticket(lista), 2), ticket));
+
+  const prods = [...agrupar(lista, v => v.produto)].map(([n, l]) => ({n, v:soma(l), q:l.reduce((t, x) => t + x.quantidade, 0)})).sort((a, b) => b.v - a.v);
+  const dias = [1,2,3,4,5,6].map(d => { const l = lista.filter(v => diaDe(v) === d), n = new Set(D.vendas.filter(v => (mes === null || mesDe(v) === mes) && diaDe(v) === d).map(v => v.data)).size; return {d, v:n ? soma(l) / n : 0}; });
+  const pags = [...agrupar(lista, v => v.pagamento)].map(([n, l]) => ({n, v:l.length / lista.length, t:soma(l)})).sort((a, b) => b.v - a.v);
+  const melhor = dias.reduce((a, b) => b.v > a.v ? b : a), pior = dias.reduce((a, b) => b.v < a.v ? b : a), tres = prods.slice(0, 3);
+  const frases = [
+    `${DIAL[melhor.d][0].toUpperCase() + DIAL[melhor.d].slice(1)} é o dia mais forte: ${real(melhor.v)} em média, contra ${real(pior.v)} na ${DIAL[pior.d]}.`.replace("na sábado", "no sábado"),
+    prods.length > 3 ? `Três produtos trazem ${pct(soma(tres.map(p => ({valor:p.v}))) / soma(lista))} do faturamento: ${tres[0].n}, ${tres[1].n} e ${tres[2].n}.` : `O produto que mais fatura é ${prods[0].n}, com ${real(prods[0].v)}.`,
+    `${pags[0].n} é a forma de pagamento mais usada, em ${pct(pags[0].v)} das vendas.`];
+  $("frases").replaceChildren(...frases.map(f => el("li", "", f)));
+
+  colunas("gMes", meses.map(m => { const v = soma(doMes(m)); return {nome:MES[m], longo:MESL[m], v, curto:milhar(v), valor:real(v), fraca:mes !== null && m !== mes}; }));
+  colunas("gDia", dias.map(x => ({nome:DIA[x.d], longo:"Média de " + DIAL[x.d], v:x.v, curto:milhar(x.v), valor:real(x.v)})));
+  barras("gProd", prods.slice(0, 6).map(p => ({nome:p.n, v:p.v, valor:real(p.v), longo:`${p.n}, ${p.q} unidades`})));
+  barras("gPag", pags.map(p => ({nome:p.n, v:p.v, valor:pct(p.v), longo:`${p.n}, ${real(p.t)}`})));
+
+  const t = el("table"), cab = el("tr"); [["Produto"],["Unidades","d"],["Faturamento","d"],["Parte do total","d"]].forEach(([x, c]) => cab.append(el("th", c, x))); t.append(cab);
+  prods.forEach(p => { const r = el("tr"); r.append(el("td", "", p.n), el("td", "d", p.q), el("td", "d", real(p.v, 2)), el("td", "d", pct(p.v / soma(lista)))); t.append(r); });
+  $("tabela").replaceChildren(t);
+}
+function montarAntes(){
+  const r = D.resumo, intro = el("div", "cartao grade"), d = el("div");
+  d.append(el("h2", "", "Como os dados chegaram"), el("p", "sub", `${r.abas} abas, cada uma de um jeito. Datas, valores e nomes de produtos escritos de várias formas, ${r.duplicadas} vendas lançadas duas vezes, ${r.canceladas} canceladas misturadas e ${r.totais} linhas de total no meio.`));
+  intro.append(d); $("antes").append(intro);
+  D.antes.forEach(a => { const c = el("div", "cartao grade"), w = el("div", "rolagem planilha"), t = el("table"); a.linhas.forEach(l => { const tr = el("tr"); l.forEach(x => tr.append(el("td", "", x))); t.append(tr); });
+    w.append(el("h2", "", `Aba "${a.nome}"`), t); c.append(w); $("antes").append(c); });
+}
+function ver(qual){ const a = qual === "antes"; $("antes").hidden = !a; $("depois").hidden = a; $("bAntes").setAttribute("aria-pressed", a); $("bDepois").setAttribute("aria-pressed", !a); }
+$("bAntes").onclick = () => ver("antes"); $("bDepois").onclick = () => ver("depois");
+$("fMes").onchange = $("fCat").onchange = desenhar;
+montarAntes(); desenhar(); if (location.hash === "#antes") ver("antes");
+</script>
+</body>
+</html>

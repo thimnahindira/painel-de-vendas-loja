@@ -1,0 +1,728 @@
+pedido,data,produto,categoria,quantidade,valor,pagamento
+1001,2026-06-01,Kit presente,Presentes,2,318.00,Pix
+1002,2026-06-01,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1003,2026-06-01,Caderno ilustrado,Papelaria,1,42.00,Pix
+1004,2026-06-01,Caneca artesanal,Cozinha,1,59.00,Pix
+1005,2026-06-02,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1006,2026-06-02,Vaso de cerâmica,Decoração,3,357.00,Cartão de crédito
+1007,2026-06-02,Caderno ilustrado,Papelaria,2,84.00,Pix
+1008,2026-06-02,Caderno ilustrado,Papelaria,3,126.00,Dinheiro
+1009,2026-06-03,Caneca artesanal,Cozinha,2,118.00,Pix
+1010,2026-06-03,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1011,2026-06-03,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1012,2026-06-03,Kit presente,Presentes,1,159.00,Pix
+1013,2026-06-04,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1014,2026-06-04,Quadro decorativo,Decoração,1,189.00,Pix
+1015,2026-06-04,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1016,2026-06-05,Kit presente,Presentes,1,159.00,Pix
+1017,2026-06-05,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1018,2026-06-05,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1019,2026-06-05,Kit presente,Presentes,2,318.00,Cartão de crédito
+1020,2026-06-06,Kit presente,Presentes,3,477.00,Pix
+1021,2026-06-06,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1023,2026-06-06,Vela aromática,Decoração,2,99.80,Pix
+1024,2026-06-06,Caneca artesanal,Cozinha,1,59.00,Pix
+1025,2026-06-06,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1026,2026-06-06,Vela aromática,Decoração,2,99.80,Cartão de débito
+1027,2026-06-06,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1028,2026-06-06,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1029,2026-06-08,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1030,2026-06-09,Tábua de madeira,Cozinha,1,98.00,Pix
+1031,2026-06-09,Caderno ilustrado,Papelaria,1,42.00,Pix
+1032,2026-06-09,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1033,2026-06-09,Kit presente,Presentes,1,159.00,Pix
+1034,2026-06-10,Quadro decorativo,Decoração,2,378.00,Pix
+1035,2026-06-10,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1036,2026-06-10,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1037,2026-06-11,Tábua de madeira,Cozinha,3,294.00,Cartão de débito
+1038,2026-06-11,Caneca artesanal,Cozinha,2,118.00,Pix
+1039,2026-06-11,Vaso de cerâmica,Decoração,4,476.00,Cartão de crédito
+1040,2026-06-11,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1041,2026-06-12,Quadro decorativo,Decoração,1,189.00,Pix
+1042,2026-06-12,Caneca artesanal,Cozinha,1,59.00,Pix
+1043,2026-06-12,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1044,2026-06-12,Quadro decorativo,Decoração,1,189.00,Pix
+1045,2026-06-12,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1046,2026-06-13,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1047,2026-06-13,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1048,2026-06-13,Caneca artesanal,Cozinha,2,118.00,Pix
+1049,2026-06-13,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1050,2026-06-13,Caderno ilustrado,Papelaria,1,42.00,Pix
+1051,2026-06-13,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1052,2026-06-13,Caderno ilustrado,Papelaria,3,126.00,Pix
+1053,2026-06-15,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1054,2026-06-15,Vela aromática,Decoração,1,49.90,Dinheiro
+1055,2026-06-15,Caderno ilustrado,Papelaria,1,42.00,Pix
+1056,2026-06-16,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1057,2026-06-16,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1058,2026-06-16,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1059,2026-06-17,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1060,2026-06-17,Kit presente,Presentes,1,159.00,Cartão de crédito
+1061,2026-06-17,Caneca artesanal,Cozinha,4,236.00,Pix
+1062,2026-06-17,Planner 2027,Papelaria,1,89.00,Pix
+1063,2026-06-18,Caderno ilustrado,Papelaria,1,42.00,Pix
+1064,2026-06-18,Cesta de café da manhã,Presentes,1,229.00,Pix
+1065,2026-06-18,Kit presente,Presentes,1,159.00,Pix
+1066,2026-06-18,Caneca artesanal,Cozinha,2,118.00,Pix
+1067,2026-06-18,Kit presente,Presentes,2,318.00,Cartão de crédito
+1068,2026-06-19,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1069,2026-06-19,Vaso de cerâmica,Decoração,1,119.00,Pix
+1070,2026-06-19,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1071,2026-06-19,Tábua de madeira,Cozinha,2,196.00,Pix
+1072,2026-06-19,Kit presente,Presentes,1,159.00,Pix
+1073,2026-06-19,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1074,2026-06-19,Vela aromática,Decoração,4,199.60,Cartão de crédito
+1075,2026-06-20,Caderno ilustrado,Papelaria,1,42.00,Pix
+1076,2026-06-20,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1077,2026-06-20,Caneca artesanal,Cozinha,2,118.00,Pix
+1078,2026-06-20,Kit presente,Presentes,1,159.00,Cartão de débito
+1079,2026-06-20,Vaso de cerâmica,Decoração,4,476.00,Pix
+1080,2026-06-20,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1081,2026-06-20,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1082,2026-06-22,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1083,2026-06-22,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1084,2026-06-22,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1085,2026-06-22,Vela aromática,Decoração,3,149.70,Cartão de débito
+1086,2026-06-23,Kit presente,Presentes,1,159.00,Pix
+1087,2026-06-23,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1088,2026-06-23,Mesa lateral,Decoração,1,1290.00,Pix
+1089,2026-06-23,Caderno ilustrado,Papelaria,2,84.00,Pix
+1090,2026-06-24,Vaso de cerâmica,Decoração,1,119.00,Pix
+1091,2026-06-24,Vela aromática,Decoração,1,49.90,Pix
+1092,2026-06-24,Caneca artesanal,Cozinha,1,59.00,Pix
+1093,2026-06-25,Caneca artesanal,Cozinha,2,118.00,Pix
+1094,2026-06-25,Tábua de madeira,Cozinha,1,98.00,Pix
+1095,2026-06-25,Caneca artesanal,Cozinha,1,59.00,Pix
+1096,2026-06-25,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1097,2026-06-26,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1098,2026-06-26,Tábua de madeira,Cozinha,1,98.00,Dinheiro
+1099,2026-06-26,Kit presente,Presentes,1,159.00,Dinheiro
+1100,2026-06-27,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1101,2026-06-27,Caderno ilustrado,Papelaria,1,42.00,Pix
+1102,2026-06-27,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1103,2026-06-27,Caderno ilustrado,Papelaria,1,42.00,Dinheiro
+1104,2026-06-27,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1105,2026-06-27,Planner 2027,Papelaria,2,178.00,Cartão de crédito
+1106,2026-06-27,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1107,2026-06-29,Caneca artesanal,Cozinha,3,177.00,Cartão de crédito
+1108,2026-06-29,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1109,2026-06-30,Caderno ilustrado,Papelaria,4,168.00,Cartão de débito
+1110,2026-07-01,Caneca artesanal,Cozinha,1,59.00,Pix
+1111,2026-07-01,Vela aromática,Decoração,1,49.90,Pix
+1112,2026-07-02,Vela aromática,Decoração,1,49.90,Cartão de débito
+1113,2026-07-02,Vela aromática,Decoração,2,99.80,Pix
+1114,2026-07-02,Vela aromática,Decoração,1,49.90,Cartão de débito
+1115,2026-07-02,Vaso de cerâmica,Decoração,3,357.00,Pix
+1117,2026-07-03,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1118,2026-07-03,Vela aromática,Decoração,1,49.90,Pix
+1119,2026-07-03,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1120,2026-07-03,Vaso de cerâmica,Decoração,1,119.00,Pix
+1121,2026-07-03,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1122,2026-07-04,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1123,2026-07-04,Vela aromática,Decoração,3,149.70,Cartão de débito
+1124,2026-07-04,Vela aromática,Decoração,4,199.60,Pix
+1125,2026-07-04,Quadro decorativo,Decoração,1,189.00,Cartão de débito
+1126,2026-07-04,Vaso de cerâmica,Decoração,1,119.00,Pix
+1127,2026-07-04,Vaso de cerâmica,Decoração,3,357.00,Pix
+1128,2026-07-04,Cesta de café da manhã,Presentes,1,229.00,Pix
+1129,2026-07-06,Vaso de cerâmica,Decoração,2,238.00,Cartão de crédito
+1130,2026-07-07,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1131,2026-07-07,Planner 2027,Papelaria,4,356.00,Pix
+1132,2026-07-07,Vela aromática,Decoração,1,49.90,Pix
+1133,2026-07-08,Planner 2027,Papelaria,2,178.00,Cartão de crédito
+1134,2026-07-08,Kit presente,Presentes,2,318.00,Pix
+1135,2026-07-08,Tábua de madeira,Cozinha,3,294.00,Pix
+1136,2026-07-08,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1137,2026-07-09,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1139,2026-07-10,Vaso de cerâmica,Decoração,1,119.00,Pix
+1140,2026-07-10,Vaso de cerâmica,Decoração,1,119.00,Pix
+1142,2026-07-10,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1143,2026-07-10,Planner 2027,Papelaria,2,178.00,Cartão de débito
+1144,2026-07-11,Caneca artesanal,Cozinha,2,118.00,Pix
+1145,2026-07-11,Vela aromática,Decoração,1,49.90,Pix
+1146,2026-07-11,Cesta de café da manhã,Presentes,1,229.00,Dinheiro
+1147,2026-07-11,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1148,2026-07-11,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1149,2026-07-11,Vela aromática,Decoração,1,49.90,Cartão de débito
+1150,2026-07-11,Jogo de pratos,Cozinha,1,279.00,Cartão de débito
+1151,2026-07-11,Quadro decorativo,Decoração,1,189.00,Pix
+1152,2026-07-13,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1153,2026-07-13,Caneca artesanal,Cozinha,2,118.00,Pix
+1154,2026-07-14,Kit presente,Presentes,3,477.00,Cartão de débito
+1155,2026-07-14,Quadro decorativo,Decoração,1,189.00,Pix
+1156,2026-07-14,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1157,2026-07-14,Vela aromática,Decoração,1,49.90,Dinheiro
+1158,2026-07-15,Tábua de madeira,Cozinha,1,98.00,Dinheiro
+1159,2026-07-15,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1161,2026-07-15,Vela aromática,Decoração,1,49.90,Cartão de débito
+1162,2026-07-15,Kit presente,Presentes,2,318.00,Dinheiro
+1163,2026-07-16,Vela aromática,Decoração,1,49.90,Pix
+1164,2026-07-16,Planner 2027,Papelaria,1,89.00,Pix
+1165,2026-07-16,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1166,2026-07-16,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1167,2026-07-16,Vela aromática,Decoração,1,49.90,Pix
+1168,2026-07-17,Vaso de cerâmica,Decoração,2,238.00,Cartão de crédito
+1169,2026-07-17,Vaso de cerâmica,Decoração,1,119.00,Pix
+1170,2026-07-17,Planner 2027,Papelaria,3,267.00,Cartão de débito
+1171,2026-07-17,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1172,2026-07-17,Quadro decorativo,Decoração,2,378.00,Pix
+1173,2026-07-18,Kit presente,Presentes,1,159.00,Cartão de crédito
+1174,2026-07-18,Vela aromática,Decoração,1,49.90,Dinheiro
+1175,2026-07-18,Vela aromática,Decoração,1,49.90,Dinheiro
+1176,2026-07-18,Vela aromática,Decoração,1,49.90,Pix
+1177,2026-07-18,Caneca artesanal,Cozinha,4,236.00,Dinheiro
+1178,2026-07-18,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1179,2026-07-18,Tábua de madeira,Cozinha,1,98.00,Cartão de débito
+1180,2026-07-18,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1181,2026-07-20,Kit presente,Presentes,1,159.00,Cartão de crédito
+1182,2026-07-21,Tábua de madeira,Cozinha,1,98.00,Pix
+1183,2026-07-21,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1184,2026-07-21,Kit presente,Presentes,1,159.00,Pix
+1185,2026-07-21,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1186,2026-07-21,Planner 2027,Papelaria,3,267.00,Pix
+1187,2026-07-22,Caneca artesanal,Cozinha,1,59.00,Pix
+1188,2026-07-22,Vela aromática,Decoração,2,99.80,Pix
+1189,2026-07-22,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1190,2026-07-22,Vela aromática,Decoração,1,49.90,Pix
+1191,2026-07-23,Vela aromática,Decoração,1,49.90,Cartão de débito
+1192,2026-07-23,Kit presente,Presentes,2,318.00,Pix
+1193,2026-07-23,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1194,2026-07-24,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1196,2026-07-24,Kit presente,Presentes,1,159.00,Cartão de crédito
+1197,2026-07-24,Tábua de madeira,Cozinha,1,98.00,Dinheiro
+1198,2026-07-25,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1199,2026-07-25,Tábua de madeira,Cozinha,1,98.00,Pix
+1201,2026-07-25,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1202,2026-07-25,Kit presente,Presentes,1,159.00,Pix
+1203,2026-07-25,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1204,2026-07-25,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1205,2026-07-25,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1206,2026-07-27,Vela aromática,Decoração,1,49.90,Pix
+1207,2026-07-27,Planner 2027,Papelaria,1,89.00,Dinheiro
+1208,2026-07-27,Quadro decorativo,Decoração,3,567.00,Pix
+1209,2026-07-28,Caderno ilustrado,Papelaria,4,168.00,Pix
+1210,2026-07-28,Vaso de cerâmica,Decoração,2,238.00,Cartão de débito
+1211,2026-07-28,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1212,2026-07-29,Vela aromática,Decoração,1,49.90,Pix
+1213,2026-07-29,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1214,2026-07-29,Tábua de madeira,Cozinha,1,98.00,Pix
+1215,2026-07-30,Planner 2027,Papelaria,3,267.00,Pix
+1216,2026-07-30,Caderno ilustrado,Papelaria,1,42.00,Pix
+1217,2026-07-30,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1218,2026-07-30,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1219,2026-07-30,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1220,2026-07-30,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1221,2026-07-31,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1222,2026-07-31,Vela aromática,Decoração,1,49.90,Pix
+1223,2026-07-31,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1224,2026-07-31,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1225,2026-07-31,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1226,2026-08-01,Kit presente,Presentes,1,159.00,Pix
+1227,2026-08-01,Kit presente,Presentes,1,159.00,Pix
+1229,2026-08-01,Caneca artesanal,Cozinha,1,59.00,Pix
+1230,2026-08-01,Caderno ilustrado,Papelaria,1,42.00,Pix
+1231,2026-08-01,Vela aromática,Decoração,4,199.60,Pix
+1232,2026-08-01,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1233,2026-08-03,Vela aromática,Decoração,1,49.90,Dinheiro
+1234,2026-08-03,Tábua de madeira,Cozinha,4,392.00,Pix
+1235,2026-08-03,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1236,2026-08-03,Quadro decorativo,Decoração,3,567.00,Pix
+1237,2026-08-04,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1238,2026-08-04,Caderno ilustrado,Papelaria,2,84.00,Pix
+1239,2026-08-04,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1240,2026-08-05,Kit presente,Presentes,1,159.00,Cartão de crédito
+1241,2026-08-05,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1242,2026-08-05,Caderno ilustrado,Papelaria,2,84.00,Pix
+1243,2026-08-05,Caderno ilustrado,Papelaria,1,42.00,Pix
+1244,2026-08-06,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1245,2026-08-06,Mesa lateral,Decoração,1,1290.00,Pix
+1246,2026-08-06,Planner 2027,Papelaria,1,89.00,Pix
+1247,2026-08-06,Planner 2027,Papelaria,1,89.00,Cartão de débito
+1248,2026-08-06,Tábua de madeira,Cozinha,4,392.00,Pix
+1249,2026-08-07,Kit presente,Presentes,3,477.00,Cartão de crédito
+1250,2026-08-07,Tábua de madeira,Cozinha,4,392.00,Cartão de débito
+1251,2026-08-07,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1252,2026-08-07,Tábua de madeira,Cozinha,2,196.00,Pix
+1253,2026-08-07,Tábua de madeira,Cozinha,1,98.00,Pix
+1254,2026-08-07,Vela aromática,Decoração,2,99.80,Pix
+1255,2026-08-07,Kit presente,Presentes,1,159.00,Cartão de débito
+1256,2026-08-08,Vela aromática,Decoração,1,49.90,Pix
+1257,2026-08-08,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1259,2026-08-08,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1260,2026-08-08,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1261,2026-08-08,Kit presente,Presentes,1,159.00,Cartão de crédito
+1262,2026-08-08,Cesta de café da manhã,Presentes,1,229.00,Pix
+1263,2026-08-08,Quadro decorativo,Decoração,2,378.00,Cartão de crédito
+1264,2026-08-08,Caneca artesanal,Cozinha,1,59.00,Pix
+1265,2026-08-10,Vaso de cerâmica,Decoração,3,357.00,Cartão de crédito
+1266,2026-08-10,Caneca artesanal,Cozinha,1,59.00,Pix
+1267,2026-08-11,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1268,2026-08-11,Kit presente,Presentes,1,159.00,Pix
+1269,2026-08-11,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1270,2026-08-11,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1271,2026-08-11,Vela aromática,Decoração,2,99.80,Cartão de débito
+1272,2026-08-11,Caderno ilustrado,Papelaria,3,126.00,Cartão de débito
+1273,2026-08-11,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1274,2026-08-12,Cesta de café da manhã,Presentes,1,229.00,Pix
+1275,2026-08-12,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1276,2026-08-12,Quadro decorativo,Decoração,4,756.00,Pix
+1277,2026-08-12,Planner 2027,Papelaria,1,89.00,Pix
+1278,2026-08-13,Caderno ilustrado,Papelaria,1,42.00,Pix
+1279,2026-08-13,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1280,2026-08-13,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1281,2026-08-13,Vaso de cerâmica,Decoração,3,357.00,Pix
+1282,2026-08-14,Vaso de cerâmica,Decoração,1,119.00,Pix
+1283,2026-08-14,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1284,2026-08-14,Caderno ilustrado,Papelaria,1,42.00,Pix
+1285,2026-08-14,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1286,2026-08-14,Vela aromática,Decoração,2,99.80,Dinheiro
+1287,2026-08-14,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1288,2026-08-15,Vela aromática,Decoração,1,49.90,Pix
+1289,2026-08-15,Vaso de cerâmica,Decoração,3,357.00,Cartão de crédito
+1290,2026-08-15,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1291,2026-08-15,Caneca artesanal,Cozinha,1,59.00,Pix
+1292,2026-08-15,Vela aromática,Decoração,1,49.90,Pix
+1293,2026-08-15,Caderno ilustrado,Papelaria,1,42.00,Dinheiro
+1294,2026-08-15,Caneca artesanal,Cozinha,1,59.00,Pix
+1295,2026-08-15,Jogo de pratos,Cozinha,1,279.00,Cartão de débito
+1296,2026-08-17,Vela aromática,Decoração,1,49.90,Pix
+1297,2026-08-17,Kit presente,Presentes,3,477.00,Cartão de débito
+1298,2026-08-18,Vela aromática,Decoração,2,99.80,Cartão de débito
+1299,2026-08-19,Tábua de madeira,Cozinha,1,98.00,Cartão de débito
+1300,2026-08-19,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1301,2026-08-20,Vela aromática,Decoração,1,49.90,Cartão de débito
+1302,2026-08-20,Jogo de pratos,Cozinha,1,279.00,Pix
+1303,2026-08-20,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1304,2026-08-20,Vela aromática,Decoração,2,99.80,Pix
+1305,2026-08-21,Caderno ilustrado,Papelaria,1,42.00,Pix
+1306,2026-08-21,Tábua de madeira,Cozinha,2,196.00,Pix
+1307,2026-08-21,Vaso de cerâmica,Decoração,2,238.00,Pix
+1308,2026-08-21,Cesta de café da manhã,Presentes,1,229.00,Pix
+1310,2026-08-21,Caneca artesanal,Cozinha,2,118.00,Pix
+1311,2026-08-21,Vaso de cerâmica,Decoração,2,238.00,Cartão de crédito
+1312,2026-08-21,Caneca artesanal,Cozinha,3,177.00,Pix
+1313,2026-08-22,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1314,2026-08-22,Quadro decorativo,Decoração,1,189.00,Pix
+1315,2026-08-22,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1316,2026-08-22,Kit presente,Presentes,4,636.00,Cartão de crédito
+1317,2026-08-22,Cesta de café da manhã,Presentes,1,229.00,Pix
+1318,2026-08-22,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1319,2026-08-22,Caneca artesanal,Cozinha,1,59.00,Pix
+1320,2026-08-24,Vaso de cerâmica,Decoração,1,119.00,Pix
+1321,2026-08-24,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1322,2026-08-24,Planner 2027,Papelaria,4,356.00,Cartão de crédito
+1323,2026-08-25,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1324,2026-08-25,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1325,2026-08-25,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1327,2026-08-26,Vela aromática,Decoração,3,149.70,Cartão de crédito
+1328,2026-08-26,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1329,2026-08-26,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1330,2026-08-27,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1331,2026-08-27,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1332,2026-08-27,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1333,2026-08-27,Vela aromática,Decoração,1,49.90,Cartão de débito
+1334,2026-08-28,Vela aromática,Decoração,4,199.60,Cartão de débito
+1335,2026-08-28,Tábua de madeira,Cozinha,1,98.00,Cartão de débito
+1336,2026-08-28,Cesta de café da manhã,Presentes,1,229.00,Pix
+1337,2026-08-28,Caderno ilustrado,Papelaria,2,84.00,Pix
+1338,2026-08-29,Caneca artesanal,Cozinha,2,118.00,Pix
+1339,2026-08-29,Jogo de pratos,Cozinha,1,279.00,Pix
+1340,2026-08-29,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1341,2026-08-29,Caneca artesanal,Cozinha,2,118.00,Pix
+1342,2026-08-29,Planner 2027,Papelaria,1,89.00,Pix
+1343,2026-08-29,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1344,2026-08-29,Kit presente,Presentes,1,159.00,Dinheiro
+1345,2026-08-29,Vela aromática,Decoração,1,49.90,Pix
+1346,2026-08-29,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1347,2026-08-31,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1348,2026-08-31,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1349,2026-09-01,Vela aromática,Decoração,2,99.80,Pix
+1350,2026-09-01,Vela aromática,Decoração,1,49.90,Pix
+1351,2026-09-01,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1352,2026-09-01,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1353,2026-09-02,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1354,2026-09-02,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1355,2026-09-03,Caderno ilustrado,Papelaria,1,42.00,Pix
+1356,2026-09-03,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1357,2026-09-03,Caneca artesanal,Cozinha,3,177.00,Pix
+1358,2026-09-03,Vela aromática,Decoração,1,49.90,Pix
+1359,2026-09-04,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1360,2026-09-04,Caderno ilustrado,Papelaria,2,84.00,Cartão de débito
+1361,2026-09-04,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1362,2026-09-04,Kit presente,Presentes,2,318.00,Pix
+1363,2026-09-04,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1364,2026-09-05,Kit presente,Presentes,1,159.00,Pix
+1365,2026-09-05,Vela aromática,Decoração,1,49.90,Pix
+1366,2026-09-05,Caneca artesanal,Cozinha,2,118.00,Cartão de débito
+1367,2026-09-05,Kit presente,Presentes,1,159.00,Cartão de crédito
+1368,2026-09-05,Kit presente,Presentes,1,159.00,Pix
+1369,2026-09-05,Vaso de cerâmica,Decoração,1,119.00,Pix
+1370,2026-09-05,Mesa lateral,Decoração,1,1290.00,Pix
+1371,2026-09-07,Jogo de pratos,Cozinha,1,279.00,Pix
+1372,2026-09-07,Vaso de cerâmica,Decoração,2,238.00,Pix
+1373,2026-09-08,Planner 2027,Papelaria,1,89.00,Pix
+1374,2026-09-08,Vela aromática,Decoração,2,99.80,Pix
+1375,2026-09-08,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1376,2026-09-08,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1377,2026-09-09,Caderno ilustrado,Papelaria,2,84.00,Pix
+1378,2026-09-09,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1379,2026-09-09,Caneca artesanal,Cozinha,1,59.00,Pix
+1380,2026-09-10,Caneca artesanal,Cozinha,1,59.00,Pix
+1381,2026-09-10,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1382,2026-09-10,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1383,2026-09-10,Caderno ilustrado,Papelaria,1,42.00,Pix
+1384,2026-09-10,Tábua de madeira,Cozinha,1,98.00,Pix
+1385,2026-09-11,Vaso de cerâmica,Decoração,1,119.00,Dinheiro
+1386,2026-09-11,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1387,2026-09-11,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1388,2026-09-11,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1389,2026-09-11,Tábua de madeira,Cozinha,2,196.00,Cartão de crédito
+1390,2026-09-12,Cesta de café da manhã,Presentes,1,229.00,Pix
+1391,2026-09-12,Tábua de madeira,Cozinha,2,196.00,Dinheiro
+1392,2026-09-12,Vela aromática,Decoração,1,49.90,Cartão de débito
+1393,2026-09-12,Vela aromática,Decoração,3,149.70,Cartão de crédito
+1394,2026-09-12,Caderno ilustrado,Papelaria,1,42.00,Pix
+1395,2026-09-12,Planner 2027,Papelaria,3,267.00,Pix
+1396,2026-09-12,Caneca artesanal,Cozinha,1,59.00,Pix
+1397,2026-09-12,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1398,2026-09-12,Vela aromática,Decoração,2,99.80,Pix
+1399,2026-09-14,Vela aromática,Decoração,2,99.80,Pix
+1400,2026-09-14,Vela aromática,Decoração,1,49.90,Pix
+1401,2026-09-15,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1402,2026-09-15,Vela aromática,Decoração,1,49.90,Pix
+1403,2026-09-15,Quadro decorativo,Decoração,1,189.00,Pix
+1404,2026-09-15,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1405,2026-09-16,Jogo de pratos,Cozinha,1,279.00,Pix
+1406,2026-09-16,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1407,2026-09-16,Vela aromática,Decoração,1,49.90,Pix
+1408,2026-09-16,Vela aromática,Decoração,1,49.90,Pix
+1409,2026-09-17,Kit presente,Presentes,1,159.00,Cartão de crédito
+1410,2026-09-17,Quadro decorativo,Decoração,1,189.00,Cartão de débito
+1411,2026-09-17,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1412,2026-09-17,Vaso de cerâmica,Decoração,1,119.00,Pix
+1413,2026-09-18,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1414,2026-09-18,Caneca artesanal,Cozinha,2,118.00,Cartão de crédito
+1415,2026-09-18,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1416,2026-09-18,Caneca artesanal,Cozinha,2,118.00,Pix
+1417,2026-09-18,Tábua de madeira,Cozinha,2,196.00,Pix
+1418,2026-09-18,Vela aromática,Decoração,1,49.90,Pix
+1419,2026-09-18,Caneca artesanal,Cozinha,2,118.00,Pix
+1420,2026-09-19,Vaso de cerâmica,Decoração,1,119.00,Pix
+1421,2026-09-19,Vaso de cerâmica,Decoração,2,238.00,Pix
+1422,2026-09-19,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1423,2026-09-19,Quadro decorativo,Decoração,4,756.00,Dinheiro
+1424,2026-09-19,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1425,2026-09-19,Caderno ilustrado,Papelaria,1,42.00,Pix
+1426,2026-09-19,Caneca artesanal,Cozinha,1,59.00,Pix
+1427,2026-09-19,Caneca artesanal,Cozinha,1,59.00,Pix
+1428,2026-09-21,Tábua de madeira,Cozinha,2,196.00,Cartão de crédito
+1429,2026-09-21,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1430,2026-09-22,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1431,2026-09-22,Vela aromática,Decoração,1,49.90,Dinheiro
+1432,2026-09-22,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1433,2026-09-22,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1434,2026-09-23,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1435,2026-09-23,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1436,2026-09-23,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1437,2026-09-23,Vaso de cerâmica,Decoração,2,238.00,Pix
+1438,2026-09-23,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1439,2026-09-23,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1440,2026-09-24,Caneca artesanal,Cozinha,1,59.00,Pix
+1441,2026-09-24,Caneca artesanal,Cozinha,1,59.00,Pix
+1443,2026-09-24,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1444,2026-09-24,Vela aromática,Decoração,2,99.80,Pix
+1445,2026-09-24,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1446,2026-09-25,Vela aromática,Decoração,2,99.80,Cartão de débito
+1447,2026-09-25,Vela aromática,Decoração,2,99.80,Pix
+1448,2026-09-25,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1449,2026-09-25,Caderno ilustrado,Papelaria,1,42.00,Pix
+1450,2026-09-25,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1451,2026-09-26,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1452,2026-09-26,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1453,2026-09-26,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1455,2026-09-26,Cesta de café da manhã,Presentes,1,229.00,Dinheiro
+1456,2026-09-26,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1457,2026-09-26,Planner 2027,Papelaria,1,89.00,Pix
+1458,2026-09-26,Caneca artesanal,Cozinha,1,59.00,Pix
+1459,2026-09-26,Quadro decorativo,Decoração,2,378.00,Cartão de crédito
+1460,2026-09-28,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1461,2026-09-28,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1462,2026-09-29,Caneca artesanal,Cozinha,2,118.00,Pix
+1463,2026-09-29,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1464,2026-09-30,Planner 2027,Papelaria,2,178.00,Pix
+1465,2026-09-30,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1466,2026-09-30,Vaso de cerâmica,Decoração,3,357.00,Dinheiro
+1467,2026-10-01,Jogo de pratos,Cozinha,1,279.00,Pix
+1468,2026-10-01,Vaso de cerâmica,Decoração,1,119.00,Pix
+1469,2026-10-01,Jogo de pratos,Cozinha,1,279.00,Pix
+1470,2026-10-01,Vela aromática,Decoração,1,49.90,Cartão de débito
+1471,2026-10-01,Caneca artesanal,Cozinha,2,118.00,Pix
+1472,2026-10-01,Kit presente,Presentes,2,318.00,Cartão de crédito
+1473,2026-10-02,Caneca artesanal,Cozinha,3,177.00,Cartão de crédito
+1474,2026-10-02,Caderno ilustrado,Papelaria,2,84.00,Pix
+1476,2026-10-02,Jogo de pratos,Cozinha,1,279.00,Pix
+1477,2026-10-02,Planner 2027,Papelaria,1,89.00,Cartão de débito
+1478,2026-10-02,Planner 2027,Papelaria,1,89.00,Pix
+1479,2026-10-02,Caneca artesanal,Cozinha,1,59.00,Pix
+1480,2026-10-03,Caneca artesanal,Cozinha,1,59.00,Pix
+1481,2026-10-03,Cesta de café da manhã,Presentes,1,229.00,Pix
+1482,2026-10-03,Kit presente,Presentes,3,477.00,Cartão de crédito
+1483,2026-10-03,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1484,2026-10-03,Caderno ilustrado,Papelaria,4,168.00,Cartão de débito
+1485,2026-10-03,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1486,2026-10-03,Planner 2027,Papelaria,1,89.00,Dinheiro
+1487,2026-10-03,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1488,2026-10-03,Planner 2027,Papelaria,2,178.00,Dinheiro
+1489,2026-10-05,Planner 2027,Papelaria,3,267.00,Cartão de crédito
+1490,2026-10-05,Vela aromática,Decoração,1,49.90,Cartão de débito
+1491,2026-10-05,Planner 2027,Papelaria,1,89.00,Cartão de débito
+1492,2026-10-06,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1493,2026-10-07,Caneca artesanal,Cozinha,1,59.00,Pix
+1494,2026-10-07,Vela aromática,Decoração,1,49.90,Dinheiro
+1495,2026-10-07,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1496,2026-10-07,Vela aromática,Decoração,4,199.60,Dinheiro
+1497,2026-10-08,Planner 2027,Papelaria,2,178.00,Pix
+1498,2026-10-08,Kit presente,Presentes,2,318.00,Cartão de débito
+1499,2026-10-08,Tábua de madeira,Cozinha,1,98.00,Dinheiro
+1500,2026-10-08,Kit presente,Presentes,2,318.00,Cartão de débito
+1501,2026-10-08,Tábua de madeira,Cozinha,2,196.00,Pix
+1502,2026-10-08,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1503,2026-10-09,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1504,2026-10-09,Vela aromática,Decoração,2,99.80,Pix
+1505,2026-10-09,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1506,2026-10-09,Caneca artesanal,Cozinha,3,177.00,Cartão de crédito
+1507,2026-10-09,Caneca artesanal,Cozinha,1,59.00,Pix
+1508,2026-10-10,Kit presente,Presentes,1,159.00,Cartão de crédito
+1509,2026-10-10,Jogo de pratos,Cozinha,1,279.00,Pix
+1510,2026-10-10,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1511,2026-10-10,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1512,2026-10-10,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1513,2026-10-10,Jogo de pratos,Cozinha,1,279.00,Pix
+1514,2026-10-10,Vela aromática,Decoração,1,49.90,Pix
+1515,2026-10-10,Caderno ilustrado,Papelaria,1,42.00,Pix
+1516,2026-10-10,Caneca artesanal,Cozinha,1,59.00,Pix
+1517,2026-10-10,Vaso de cerâmica,Decoração,1,119.00,Pix
+1518,2026-10-12,Caneca artesanal,Cozinha,1,59.00,Pix
+1519,2026-10-12,Kit presente,Presentes,2,318.00,Cartão de crédito
+1520,2026-10-12,Planner 2027,Papelaria,1,89.00,Pix
+1521,2026-10-13,Vela aromática,Decoração,1,49.90,Pix
+1522,2026-10-13,Planner 2027,Papelaria,1,89.00,Dinheiro
+1523,2026-10-13,Tábua de madeira,Cozinha,2,196.00,Pix
+1524,2026-10-13,Planner 2027,Papelaria,1,89.00,Pix
+1525,2026-10-13,Mesa lateral,Decoração,1,1290.00,Cartão de débito
+1526,2026-10-14,Quadro decorativo,Decoração,2,378.00,Cartão de crédito
+1527,2026-10-14,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1528,2026-10-14,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1529,2026-10-15,Quadro decorativo,Decoração,1,189.00,Cartão de débito
+1530,2026-10-15,Kit presente,Presentes,1,159.00,Pix
+1532,2026-10-15,Quadro decorativo,Decoração,1,189.00,Pix
+1533,2026-10-16,Vaso de cerâmica,Decoração,2,238.00,Pix
+1535,2026-10-16,Planner 2027,Papelaria,1,89.00,Pix
+1536,2026-10-16,Planner 2027,Papelaria,4,356.00,Dinheiro
+1537,2026-10-16,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1538,2026-10-16,Cesta de café da manhã,Presentes,1,229.00,Pix
+1539,2026-10-16,Kit presente,Presentes,2,318.00,Cartão de crédito
+1540,2026-10-16,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1541,2026-10-17,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1542,2026-10-17,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1543,2026-10-17,Vela aromática,Decoração,1,49.90,Pix
+1544,2026-10-17,Tábua de madeira,Cozinha,2,196.00,Cartão de crédito
+1545,2026-10-17,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1546,2026-10-17,Tábua de madeira,Cozinha,1,98.00,Pix
+1547,2026-10-17,Kit presente,Presentes,1,159.00,Dinheiro
+1548,2026-10-17,Quadro decorativo,Decoração,1,189.00,Pix
+1549,2026-10-19,Vela aromática,Decoração,1,49.90,Pix
+1550,2026-10-19,Caderno ilustrado,Papelaria,3,126.00,Cartão de crédito
+1551,2026-10-20,Caneca artesanal,Cozinha,1,59.00,Pix
+1552,2026-10-20,Kit presente,Presentes,1,159.00,Cartão de débito
+1553,2026-10-20,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1554,2026-10-21,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1555,2026-10-21,Caderno ilustrado,Papelaria,1,42.00,Pix
+1556,2026-10-21,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1557,2026-10-21,Tábua de madeira,Cozinha,1,98.00,Pix
+1558,2026-10-21,Cesta de café da manhã,Presentes,1,229.00,Pix
+1559,2026-10-22,Planner 2027,Papelaria,1,89.00,Cartão de débito
+1562,2026-10-23,Vaso de cerâmica,Decoração,1,119.00,Pix
+1563,2026-10-23,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1564,2026-10-23,Caderno ilustrado,Papelaria,1,42.00,Pix
+1565,2026-10-23,Kit presente,Presentes,1,159.00,Pix
+1566,2026-10-23,Caderno ilustrado,Papelaria,2,84.00,Pix
+1567,2026-10-23,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1568,2026-10-23,Planner 2027,Papelaria,1,89.00,Dinheiro
+1569,2026-10-24,Quadro decorativo,Decoração,1,189.00,Pix
+1570,2026-10-24,Vela aromática,Decoração,1,49.90,Pix
+1571,2026-10-24,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1572,2026-10-24,Vela aromática,Decoração,1,49.90,Pix
+1573,2026-10-24,Kit presente,Presentes,2,318.00,Dinheiro
+1574,2026-10-24,Vela aromática,Decoração,2,99.80,Pix
+1575,2026-10-24,Caneca artesanal,Cozinha,1,59.00,Pix
+1576,2026-10-24,Tábua de madeira,Cozinha,2,196.00,Pix
+1577,2026-10-24,Tábua de madeira,Cozinha,2,196.00,Cartão de crédito
+1578,2026-10-24,Tábua de madeira,Cozinha,2,196.00,Cartão de crédito
+1579,2026-10-26,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1580,2026-10-26,Planner 2027,Papelaria,1,89.00,Pix
+1581,2026-10-27,Tábua de madeira,Cozinha,2,196.00,Cartão de débito
+1582,2026-10-27,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1583,2026-10-27,Caneca artesanal,Cozinha,2,118.00,Dinheiro
+1584,2026-10-28,Planner 2027,Papelaria,1,89.00,Dinheiro
+1585,2026-10-28,Quadro decorativo,Decoração,3,567.00,Pix
+1586,2026-10-28,Planner 2027,Papelaria,1,89.00,Dinheiro
+1587,2026-10-28,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1588,2026-10-29,Vaso de cerâmica,Decoração,4,476.00,Pix
+1589,2026-10-29,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1590,2026-10-29,Planner 2027,Papelaria,2,178.00,Pix
+1591,2026-10-29,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1592,2026-10-29,Caderno ilustrado,Papelaria,1,42.00,Pix
+1593,2026-10-30,Quadro decorativo,Decoração,2,378.00,Cartão de débito
+1594,2026-10-30,Caderno ilustrado,Papelaria,1,42.00,Dinheiro
+1595,2026-10-30,Planner 2027,Papelaria,1,89.00,Pix
+1596,2026-10-30,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1597,2026-10-30,Vaso de cerâmica,Decoração,1,119.00,Pix
+1598,2026-10-30,Caneca artesanal,Cozinha,1,59.00,Pix
+1599,2026-10-30,Vaso de cerâmica,Decoração,1,119.00,Pix
+1600,2026-10-31,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1601,2026-10-31,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1602,2026-10-31,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1603,2026-10-31,Vela aromática,Decoração,3,149.70,Cartão de débito
+1604,2026-10-31,Vaso de cerâmica,Decoração,2,238.00,Dinheiro
+1605,2026-10-31,Planner 2027,Papelaria,2,178.00,Pix
+1606,2026-10-31,Tábua de madeira,Cozinha,1,98.00,Dinheiro
+1607,2026-10-31,Caneca artesanal,Cozinha,1,59.00,Pix
+1608,2026-10-31,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1609,2026-10-31,Tábua de madeira,Cozinha,1,98.00,Pix
+1611,2026-11-02,Planner 2027,Papelaria,1,89.00,Cartão de débito
+1612,2026-11-02,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1613,2026-11-02,Vela aromática,Decoração,1,49.90,Pix
+1614,2026-11-02,Planner 2027,Papelaria,2,178.00,Cartão de crédito
+1615,2026-11-02,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1616,2026-11-03,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1617,2026-11-03,Caneca artesanal,Cozinha,1,59.00,Pix
+1618,2026-11-03,Vela aromática,Decoração,1,49.90,Pix
+1619,2026-11-03,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1620,2026-11-04,Tábua de madeira,Cozinha,2,196.00,Pix
+1621,2026-11-04,Quadro decorativo,Decoração,1,189.00,Pix
+1622,2026-11-04,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1623,2026-11-04,Vela aromática,Decoração,1,49.90,Pix
+1624,2026-11-05,Vela aromática,Decoração,1,49.90,Cartão de débito
+1625,2026-11-05,Vela aromática,Decoração,1,49.90,Pix
+1626,2026-11-05,Caneca artesanal,Cozinha,2,118.00,Pix
+1627,2026-11-05,Vaso de cerâmica,Decoração,2,238.00,Pix
+1628,2026-11-05,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1629,2026-11-05,Vela aromática,Decoração,4,199.60,Pix
+1630,2026-11-06,Caneca artesanal,Cozinha,1,59.00,Pix
+1631,2026-11-06,Caderno ilustrado,Papelaria,1,42.00,Cartão de débito
+1632,2026-11-06,Caneca artesanal,Cozinha,1,59.00,Pix
+1633,2026-11-06,Caneca artesanal,Cozinha,1,59.00,Pix
+1634,2026-11-06,Vaso de cerâmica,Decoração,1,119.00,Pix
+1635,2026-11-06,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1636,2026-11-06,Vela aromática,Decoração,1,49.90,Dinheiro
+1637,2026-11-06,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1638,2026-11-07,Jogo de pratos,Cozinha,1,279.00,Cartão de crédito
+1639,2026-11-07,Kit presente,Presentes,2,318.00,Cartão de crédito
+1640,2026-11-07,Planner 2027,Papelaria,1,89.00,Pix
+1641,2026-11-07,Caderno ilustrado,Papelaria,1,42.00,Pix
+1642,2026-11-07,Caneca artesanal,Cozinha,2,118.00,Cartão de débito
+1643,2026-11-07,Cesta de café da manhã,Presentes,1,229.00,Pix
+1644,2026-11-07,Caneca artesanal,Cozinha,1,59.00,Pix
+1645,2026-11-07,Kit presente,Presentes,1,159.00,Cartão de débito
+1646,2026-11-07,Quadro decorativo,Decoração,1,189.00,Cartão de débito
+1647,2026-11-07,Kit presente,Presentes,1,159.00,Cartão de crédito
+1648,2026-11-09,Vaso de cerâmica,Decoração,2,238.00,Pix
+1649,2026-11-09,Vaso de cerâmica,Decoração,2,238.00,Cartão de crédito
+1650,2026-11-09,Planner 2027,Papelaria,2,178.00,Pix
+1651,2026-11-10,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1652,2026-11-10,Quadro decorativo,Decoração,1,189.00,Pix
+1653,2026-11-10,Kit presente,Presentes,1,159.00,Cartão de crédito
+1654,2026-11-11,Quadro decorativo,Decoração,1,189.00,Pix
+1655,2026-11-11,Caneca artesanal,Cozinha,3,177.00,Cartão de débito
+1656,2026-11-11,Kit presente,Presentes,2,318.00,Pix
+1657,2026-11-12,Planner 2027,Papelaria,1,89.00,Dinheiro
+1658,2026-11-12,Vaso de cerâmica,Decoração,3,357.00,Cartão de crédito
+1659,2026-11-12,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1660,2026-11-12,Caderno ilustrado,Papelaria,3,126.00,Pix
+1661,2026-11-12,Vela aromática,Decoração,1,49.90,Pix
+1662,2026-11-12,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1663,2026-11-13,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1664,2026-11-13,Vela aromática,Decoração,1,49.90,Pix
+1665,2026-11-13,Vela aromática,Decoração,2,99.80,Pix
+1666,2026-11-13,Quadro decorativo,Decoração,1,189.00,Pix
+1667,2026-11-13,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1668,2026-11-13,Vaso de cerâmica,Decoração,1,119.00,Pix
+1669,2026-11-13,Vaso de cerâmica,Decoração,1,119.00,Dinheiro
+1670,2026-11-13,Vaso de cerâmica,Decoração,1,119.00,Pix
+1671,2026-11-14,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1672,2026-11-14,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1673,2026-11-14,Vaso de cerâmica,Decoração,3,357.00,Cartão de crédito
+1674,2026-11-14,Vela aromática,Decoração,2,99.80,Dinheiro
+1675,2026-11-14,Vaso de cerâmica,Decoração,2,238.00,Cartão de crédito
+1676,2026-11-14,Vela aromática,Decoração,1,49.90,Pix
+1677,2026-11-14,Caneca artesanal,Cozinha,1,59.00,Pix
+1678,2026-11-14,Caneca artesanal,Cozinha,3,177.00,Pix
+1679,2026-11-14,Kit presente,Presentes,1,159.00,Pix
+1680,2026-11-14,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1681,2026-11-14,Quadro decorativo,Decoração,1,189.00,Pix
+1682,2026-11-16,Kit presente,Presentes,2,318.00,Cartão de crédito
+1683,2026-11-16,Kit presente,Presentes,3,477.00,Pix
+1684,2026-11-17,Vela aromática,Decoração,1,49.90,Pix
+1685,2026-11-17,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1686,2026-11-18,Planner 2027,Papelaria,1,89.00,Pix
+1687,2026-11-18,Cesta de café da manhã,Presentes,1,229.00,Cartão de débito
+1688,2026-11-18,Cesta de café da manhã,Presentes,1,229.00,Pix
+1689,2026-11-19,Cesta de café da manhã,Presentes,1,229.00,Pix
+1690,2026-11-19,Caneca artesanal,Cozinha,1,59.00,Dinheiro
+1692,2026-11-19,Caderno ilustrado,Papelaria,1,42.00,Pix
+1693,2026-11-19,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1694,2026-11-19,Vaso de cerâmica,Decoração,1,119.00,Cartão de crédito
+1695,2026-11-20,Kit presente,Presentes,1,159.00,Cartão de crédito
+1696,2026-11-20,Caneca artesanal,Cozinha,3,177.00,Cartão de crédito
+1697,2026-11-20,Caneca artesanal,Cozinha,1,59.00,Pix
+1698,2026-11-20,Vela aromática,Decoração,2,99.80,Cartão de crédito
+1699,2026-11-20,Caderno ilustrado,Papelaria,3,126.00,Pix
+1700,2026-11-20,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1701,2026-11-21,Cesta de café da manhã,Presentes,1,229.00,Pix
+1702,2026-11-21,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1703,2026-11-21,Vela aromática,Decoração,1,49.90,Cartão de débito
+1704,2026-11-21,Kit presente,Presentes,2,318.00,Pix
+1705,2026-11-21,Planner 2027,Papelaria,1,89.00,Pix
+1706,2026-11-21,Tábua de madeira,Cozinha,1,98.00,Cartão de crédito
+1707,2026-11-21,Vela aromática,Decoração,1,49.90,Cartão de crédito
+1708,2026-11-21,Caderno ilustrado,Papelaria,2,84.00,Cartão de crédito
+1709,2026-11-23,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1710,2026-11-23,Planner 2027,Papelaria,2,178.00,Cartão de débito
+1711,2026-11-23,Vela aromática,Decoração,1,49.90,Pix
+1712,2026-11-23,Caneca artesanal,Cozinha,2,118.00,Pix
+1713,2026-11-23,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1714,2026-11-24,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1715,2026-11-24,Jogo de pratos,Cozinha,1,279.00,Cartão de débito
+1716,2026-11-24,Caderno ilustrado,Papelaria,2,84.00,Pix
+1717,2026-11-25,Caneca artesanal,Cozinha,1,59.00,Pix
+1718,2026-11-25,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1719,2026-11-25,Quadro decorativo,Decoração,1,189.00,Cartão de crédito
+1720,2026-11-25,Caneca artesanal,Cozinha,1,59.00,Pix
+1721,2026-11-26,Planner 2027,Papelaria,1,89.00,Cartão de crédito
+1722,2026-11-26,Vela aromática,Decoração,1,49.90,Pix
+1723,2026-11-26,Quadro decorativo,Decoração,2,378.00,Dinheiro
+1724,2026-11-26,Planner 2027,Papelaria,4,356.00,Cartão de débito
+1725,2026-11-26,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1726,2026-11-26,Vela aromática,Decoração,1,49.90,Pix
+1727,2026-11-27,Kit presente,Presentes,2,318.00,Pix
+1728,2026-11-27,Vaso de cerâmica,Decoração,1,119.00,Pix
+1729,2026-11-27,Mesa lateral,Decoração,1,1290.00,Cartão de débito
+1730,2026-11-27,Vaso de cerâmica,Decoração,1,119.00,Pix
+1731,2026-11-27,Kit presente,Presentes,2,318.00,Pix
+1732,2026-11-27,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1733,2026-11-27,Caneca artesanal,Cozinha,1,59.00,Cartão de débito
+1734,2026-11-27,Vaso de cerâmica,Decoração,1,119.00,Cartão de débito
+1735,2026-11-27,Kit presente,Presentes,4,636.00,Cartão de crédito
+1736,2026-11-28,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1737,2026-11-28,Vela aromática,Decoração,2,99.80,Cartão de débito
+1738,2026-11-28,Jogo de pratos,Cozinha,1,279.00,Dinheiro
+1739,2026-11-28,Vela aromática,Decoração,2,99.80,Pix
+1740,2026-11-28,Caneca artesanal,Cozinha,1,59.00,Cartão de crédito
+1741,2026-11-28,Cesta de café da manhã,Presentes,1,229.00,Cartão de crédito
+1742,2026-11-28,Planner 2027,Papelaria,4,356.00,Cartão de crédito
+1743,2026-11-28,Caderno ilustrado,Papelaria,1,42.00,Pix
+1744,2026-11-28,Quadro decorativo,Decoração,1,189.00,Pix
+1745,2026-11-28,Quadro decorativo,Decoração,2,378.00,Cartão de crédito
+1747,2026-11-28,Caderno ilustrado,Papelaria,1,42.00,Cartão de crédito
+1748,2026-11-30,Vela aromática,Decoração,2,99.80,Cartão de débito
